@@ -5,7 +5,7 @@ This is a project which uses the Highways agency information at http://m.highway
 to get XML data regarding unplanned traffic events and put them in a recycler view in increasing "distance from current location" order
 
 Android Permissions 
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    uses-permission android:name="android.permission.INTERNET" 
+    uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" 
+    uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" 
 
