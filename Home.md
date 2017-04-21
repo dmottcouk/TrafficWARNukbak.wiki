@@ -11,6 +11,8 @@ Android Permissions
 
 Top screen
 ![topscreen](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/trafficwarnrecycler.png)
+Simple settings
+
 
 
 
