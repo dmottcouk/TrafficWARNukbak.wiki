@@ -22,7 +22,7 @@ SettingsGeneral
 Settingsnotification
 ![settingsnotifications](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/settingsnotifications.png)
 SettingsDatasync
-https://github.com/dmottcouk/TrafficWARNukbak/blob/master/settingsdataandsync.png
+![Settingsdatasync](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/settingsdataandsync.png)
 
 
 
