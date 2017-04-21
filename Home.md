@@ -15,6 +15,16 @@ Simple settings
 ![simplesettings](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/simplesettings.png)
 Detail view
 ![](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/Detailview.png)
+Top level settings
+![toplevelsettings](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/toplevelsettings.png)
+SettingsGeneral
+![settingsgeneral](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/settingsgeneral.png)
+Settingsnotification
+![settingsnotifications](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/settingsnotifications.png)
+SettingsDatasync
+https://github.com/dmottcouk/TrafficWARNukbak/blob/master/settingsdataandsync.png
+
+
 
 
 
