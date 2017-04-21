@@ -9,5 +9,8 @@ Android Permissions
  uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"   
  uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" 
 
+Top screen
+![topscreen](https://github.com/dmottcouk/TrafficWARNukbak/blob/master/trafficwarnrecycler.png)
+
 
 
